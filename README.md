@@ -4,20 +4,13 @@
   <img src="https://img.shields.io/badge/🛒%20GET%20MORE%20COMMANDS%20..%3F-GO%20TO%20CMD%20STORE%20→-FF2E93?style=for-the-badge&labelColor=0D001A" alt="Get more commands? Go to CMD Store" height="46"/>
 </a>
 
-<p><b>🛍️ Get more commands ..? Go to <a href="https://nx-command-store.vercel.app/">CMD Store</a></b><br/>
-<a href="https://nx-command-store.vercel.app/">https://nx-command-store.vercel.app/</a></p>
-
 </div>
 
 ---
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0D001A,45:7000FF,100:00D9FF&height=300&section=header&text=GOAT-BOT-UPDATED&fontSize=68&fontColor=FFFFFF&animation=twinkling&fontAlignY=40&desc=⚡%20Rebuilt.%20Refined.%20Reloaded.%20⚡&descSize=22&descAlignY=64&descColor=FFD700" width="100%" alt="GOAT-BOT-UPDATED"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=28&duration=2800&pause=600&color=9D4EDD&center=true&vCenter=true&width=850&lines=🔥+GOAT-BOT-UPDATED;⚡+Next-Generation+Messenger+Bot;💎+Premium+Automation+System;🚀+Fast+%7C+Stable+%7C+Powerful;🛡️+Built+For+Performance" alt="Typing Animation"/>
-
-<br/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D001A,45:7000FF,100:00D9FF&height=300&section=header&text=GOAT-BOT-UPDATED&fontSize=52&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40&desc=⚡%20Rebuilt.%20Refined.%20Reloaded.%20⚡&descSize=22&descAlignY=64&descColor=FFD700" width="100%" alt="GOAT-BOT-UPDATED"/>
 
 <a href="https://github.com/maybe-nx/GOAT-BOT-UPDATED"><img src="https://img.shields.io/github/stars/maybe-nx/GOAT-BOT-UPDATED?style=for-the-badge&logo=github&label=STARS&color=7000FF&labelColor=0D001A" alt="Stars"/></a>
 <a href="https://github.com/maybe-nx/GOAT-BOT-UPDATED/network/members"><img src="https://img.shields.io/github/forks/maybe-nx/GOAT-BOT-UPDATED?style=for-the-badge&logo=github&label=FORKS&color=00D9FF&labelColor=0D001A" alt="Forks"/></a>
@@ -423,10 +416,6 @@ Based on [Goat-Bot-V2](https://github.com/ntkhang03/Goat-Bot-V2) by **NTKhang**.
 *"NEGATIVE XALMAN"*
 
 **Developer • Builder • Creator**
-
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=22&duration=3000&pause=800&color=7000FF&center=true&vCenter=true&width=650&lines=BUILDING+THE+FUTURE;CODE+%7C+AI+%7C+AUTOMATION;GOAT-BOT-UPDATED" alt="NX"/>
-
-<br/>
 
 <a href="https://github.com/maybe-nx/GOAT-BOT-UPDATED"><img src="https://img.shields.io/badge/GOAT--BOT--UPDATED-7000FF?style=for-the-badge&logo=github&logoColor=white&labelColor=0D001A" alt="GOAT-BOT-UPDATED"/></a>
 
